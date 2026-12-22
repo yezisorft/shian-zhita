@@ -3,6 +3,7 @@ backups/
 dist/
 .tools/
 *.mp4
+!deliverables/**/*.mp4
 *.blend1
 optix7cache.db
 reference/*.jpg
